@@ -25,16 +25,6 @@ docx는 "My dear Watson"으로 시작하는 편지인데 문장 중간중간에 
 
 마지막 등장(179쪽) 뒤의 `(RVtX7iWp)`를 Base58로 풀면 `12 4 5`가 나온다.
 
-```python
-A = '123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz'
-def b58(s):
-    n = 0
-    for c in s: n = n * 58 + A.index(c)
-    return n.to_bytes((n.bit_length() + 7) // 8, 'big')
-b58('RVtX7iWp')                  # b'12 4 5'
-base64.a85decode('1,:RN')        # b'221B'
-```
-
 뒤의 4와 5를 docx의 4번째 `{`, 그 뒤 5글자로 읽었다. 4번째 중괄호는 `{1,:RNN87HDGDJEJDK }`이고 앞 5글자 `1,:RN`을 ASCII85로 풀면 `221B`다. 12가 무엇을 가리키는지는 확인하지 못했다.
 
 <br>

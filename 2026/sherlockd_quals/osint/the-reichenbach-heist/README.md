@@ -28,7 +28,7 @@ dossier에 할 일이 정리돼 있었다.
 
 알리바이 중 Marlowe의 시드니 사진은 "맑음"인데, 게시 시각 2:47 PM IST는 시드니 현지 19:17 AEST로 이미 해가 진 뒤다. 거짓 알리바이다.
 
-Marlowe 쪽을 더 팠다. 아바타 이미지 EXIF의 Artist가 `v.marlowe_1889`, Copyright가 `https://sherlockd.gdgrvce.club/marlowe/`였다. 거기 `robots.txt`가 `/marlowe/drops/`를 막고 있었고, 그 안에 글리프 암호 "The Reichenbach Dispatch"가 있었다. 페이지의 가림 표시가 editions 저장소를 가리켰고, 키 시트는 그 저장소의 첫 커밋(`dc77902`)에 남아 있었다. 다음 커밋에서 가려진 것이다. 글리프를 풀면 `THE STRADIVARIUS IS MINE`.
+Marlowe 쪽을 더 팠다. 아바타 이미지 EXIF의 Artist가 `v.marlowe_1889`, Copyright가 `https://sherlockd.gdgrvce.club/marlowe/`였다. 거기 `robots.txt`가 `/marlowe/drops/`를 막고 있었고, 그 안에 글리프 암호 "The Reichenbach Dispatch"가 있었다. 페이지의 가림 표시가 editions 저장소를 가리켰고, 키 시트는 그 저장소의 첫 커밋(`dc77902`)에 남아 있었다. 다음 커밋에서 가려진 것이다. 해독문 `THE STRADIVARIUS IS MINE`은 페이지 주석에 평문으로 그대로 있었다.
 
 checkpoint에 `09`, `Marlowe`를 내니 "The evidence agrees"가 나왔다. 해독문, 성, 시를 leet으로 이어 붙였다.
 

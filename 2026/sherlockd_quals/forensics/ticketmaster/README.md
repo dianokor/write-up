@@ -34,7 +34,7 @@ for g in sorted(parity):
 plain = zlib.decompress(b''.join(data[i] for i in range(n)))   # 간략화
 ```
 
-2. 내용은 "SEALED ESCROW"였다. RSW96 타임록 `y = 2^(2^t) mod n`(t=3221225472)이고, `sha256(y)[:16]`이 AES-128-GCM 키다. n은 ECM, P-1, Fermat, FactorDB 어디로도 안 깨져서 그냥 순차 제곱을 돌렸다. GMP `mpz_powm`으로 2^24번씩 끊어 체크포인트를 남기며 한 시간쯤 걸렸다.
+2. 내용은 "SEALED ESCROW"였다. RSW96 타임록 `y = 2^(2^t) mod n`(t=3221225472)이고, `sha256(y)[:16]`이 AES-128-GCM 키다. n은 ECM, P-1, Fermat, FactorDB 어디로도 안 깨져서 그냥 순차 제곱을 돌렸다. GMP `mpz_powm`으로 2^24번씩 끊어 체크포인트를 남겼고, 중간부터는 그 체크포인트를 이어받아 OpenSSL Montgomery 제곱으로 마저 돌렸다.
 3. 열린 escrow는 50001용 keylog(`CLIENT/SERVER_TRAFFIC_SECRET_0`, `RESUMPTION_MASTER_SECRET`)였다. 중간부터 잡힌 연결이라 레코드 시퀀스 번호를 맞춰 가며 복호하고 KeyUpdate를 따라갔다. 클라이언트는 `GET /upload/vault.bin/session`으로 `"mode":"0rtt-chunks"`를 받았고, NewSessionTicket 3개가 50010, 50040, 50050의 PSK가 됐다.
 4. 0-RTT로 보내는 PUT마다 `X-Escrow-KS` 헤더가 있었다. 이 값이 다음 DHE 흐름의 클라이언트 x25519 개인키였다(공개키가 다음 key_share와 일치). 이걸로 11개 흐름이 전부 풀렸고 Finished MAC도 모두 맞았다.
 5. vault가 실제로 받아들인 청크만 골랐다. 응답 코드를 보면 50030은 409, 50012의 0-RTT는 `425 Too Early`(1-RTT 재전송이 201), 50014의 두 번째 PUT이 50011의 꼬리를 덮어쓴다. 50040~50042는 TLS 단에서 0-RTT가 거절된 다른 업로드(총 3110바이트)였다.
