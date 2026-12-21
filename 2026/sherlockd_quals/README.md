@@ -5,6 +5,9 @@ GDG RVCE가 연 Sherlock'd 2026 예선(CTFd, 2026-12-20 ~ 12-21 KST, AI 참여�
 
 점수는 대회 종료 후의 동적 점수이고, 풀이 시각은 KST 기준이다.
 
+<img width="1624" height="1270" alt="2026-12-21 01 28 32" src="https://github.com/user-attachments/assets/fbdf724a-c6be-42c2-8b65-ad222aef73a5" />
+
+
 ### Web Exploitation
 
 | 문제 | 점수 | 풀이 시각 |
