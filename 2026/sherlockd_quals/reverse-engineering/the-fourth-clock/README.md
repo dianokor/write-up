@@ -37,7 +37,7 @@ def unmove(o, A2, B2, D, imm, sh):   # movement o 이후 값 -> 이전 값
     if o == 8: return sbox_inv(A2 ^ rol(B2, sh) ^ imm), B2
     # 간략화 (나머지 movement 생략)
 
-# DFS 한 단계
+# DFS 한 단계 (간략화, 다 쓴 시계 건너뛰기 생략)
 if not seal_ok(buf, c, p, key):
     continue
 cc = (ch_old ^ fw(W2, 4, t)) & 3      # 복원한 상태에서 골라지는 시계

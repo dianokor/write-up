@@ -12,7 +12,7 @@
 
 ### Analysis
 
-핸드아웃은 `READ_ME.txt`, 기계 시뮬레이터 `porter.py`, `tickets.csv`, `dials.txt`다.
+핸드아웃은 `READ_ME.txt`, 기계 시뮬레이터 `porter.py`, `tickets.csv`, `dials.txt`, `night-return.png`다.
 
 - 기계는 자리 1~6에 `Y F R E B L`, 포인터 3에서 시작한다. 스트로크마다 포인터를 그 시각의 분만큼 돌린 뒤 색(R, W, G)에 따라 타일을 바꾸고 brass, ivory 카운터를 더한다.
 - `tickets.csv`는 티켓 14장이다. 다이얼 이름, 그 다이얼 시각, 제시된 두 색(`GW` 등)이 있고 시간순이 아니다.
@@ -52,7 +52,7 @@ porter 1 ['RWRGRRGGWGGRGW']
 mine 1 ['RWRGRRGGWGGRGW']
 ```
 
-맞는 경로는 하나뿐이다. 창이 가리키는 BELFRY와 이 경로는 다음 문제 [A Carol in Brass](../a-carol-in-brass/)에서 쓴다.
+맞는 경로는 하나뿐이다. 창의 BELFRY는 다음 문제 [A Carol in Brass](../a-carol-in-brass/)의 무대이고, 이 경로는 거기서 입력으로 쓴다.
 
 <br>
 

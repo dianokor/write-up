@@ -16,7 +16,7 @@
 
 ### Analysis
 
-첨부 `the-musgrave-ritual.xlsx`는 시트 하나에 3000열 x 4000행, 칸마다 `base64("#RRGGBB")`가 들어 있다. 칸을 그대로 픽셀로 찍으면 그림이 된다. 포스터 제목이 "A CASE IN THREE PARTS"라서 단계가 셋인 듯.
+첨부 `the-musgrave-ritual.xlsx`는 시트 하나에 3000열 x 4000행, 칸마다 `base64("#RRGGBB")`가 들어 있다. 칸을 그대로 픽셀로 찍으면 그림이 된다. 포스터 부제가 "A CASE IN THREE PARTS"라서 단계가 셋인 듯.
 
 <br>
 

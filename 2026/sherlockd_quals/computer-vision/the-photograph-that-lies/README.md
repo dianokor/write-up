@@ -47,7 +47,7 @@ for mn in ['yolov8n.pt', 'yolov8x.pt', 'yolo11x.pt']:
 
 #### 삽질
 
-회중시계로 좁히기 전에 pocket_watch, newspaper, letter, exposure, Exposure를 넣었다가 모두 틀렸다. docx의 "3/3 attempts"는 실제 제한이 아니라 화면 문구를 옮겨 둔 것이었던 것 같음.
+`watch` 전에 pocket_watch, newspaper, letter, exposure, Exposure도 넣었다가 모두 틀렸다. docx의 "3/3 attempts"는 실제 제한이 아니라 화면 문구를 옮겨 둔 것이었던 것 같음.
 
 <br>
 

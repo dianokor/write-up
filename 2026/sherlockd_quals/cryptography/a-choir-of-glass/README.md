@@ -6,7 +6,7 @@
 
 ### Description
 
-> Ninety-six plates survived the fire. Each carries four voices. Holmes found that every scratch had copied the same false note into all four voices.
+> Ninety-six plates survived the fire. Each carries four voices. [...] Holmes found that every scratch had copied the same false note into all four voices.
 > Inside the rack, two winders exchange four secret registers. Its paired mirrors refuse to reflect in the ordinary field.
 
 <br>
