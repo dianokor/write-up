@@ -1,7 +1,7 @@
 # Sherlock'd 2026 Quals
 
-GDG RVCE가 연 Sherlock'd 2026 예선(CTFd, 2026-12-20 ~ 12-21 KST, AI 참여형) 풀이 모음이다.
-팀 z3r0th로 나가 38문제를 풀었고 3685점, 최종 2위로 마쳤다.
+GDG RVCE(인도 RV 공과대학 - Google Develop 그룹)가 연 Sherlock'd 2026 예선(CTFd, 2026-12-20 ~ 12-21 KST) 풀이 모음이다.
+팀 z3r0th 38문제를 풀었고 3685점, 최종 2위로 마쳤다. (솔플 아닌 솔플.. thx for claude)
 
 점수는 대회 종료 후의 동적 점수이고, 풀이 시각은 KST 기준이다.
 
